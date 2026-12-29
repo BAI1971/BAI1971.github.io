@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>过程文档 · Mingrui</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        background: #0C0C0C; color: #E9EEF2;
+        font-family: 'Kanit', sans-serif; -webkit-font-smoothing: antialiased;
+        min-height: 100vh; padding: 0 0 5rem;
+      }
+      ::selection { background: #B600A8; color: #fff; }
+      a { color: inherit; text-decoration: none; }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.5rem; }
+      .top {
+        display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem;
+        padding: 2rem 0 1.5rem; border-bottom: 1px solid rgba(255,255,255,.1);
+        font-size: .7rem; letter-spacing: .22em; text-transform: uppercase; color: #646973;
+      }
+      .top a { transition: color .2s; }
+      .top a:hover { color: #E9EEF2; }
+      h1 {
+        margin: 3.5rem 0 1rem; font-weight: 900; text-transform: uppercase;
+        letter-spacing: -.02em; line-height: 1;
+        font-size: clamp(2.6rem, 8vw, 6rem);
+        background: linear-gradient(180deg, #646973 0%, #bbccd7 100%);
+        -webkit-background-clip: text; background-clip: text;
+        -webkit-text-fill-color: transparent; color: transparent;
+      }
+      .lede { color: #8C97A1; font-size: .95rem; line-height: 1.9; max-width: 700px; }
+      .meta {
+        margin: 2rem 0 3.5rem; display: flex; flex-wrap: wrap; gap: 1.5rem;
+        font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: #646973;
+      }
+      .list { border-top: 1px solid rgba(255,255,255,.1); }
+      .item {
+        display: grid; grid-template-columns: 3.5rem 1fr auto; align-items: center;
+        gap: 1rem; padding: 1.35rem .25rem;
+        border-bottom: 1px solid rgba(255,255,255,.1);
+        transition: background .25s;
+      }
+      .item:hover { background: rgba(255,255,255,.03); }
+      .n { font-size: .72rem; letter-spacing: .18em; color: #646973; }
+      .name { font-size: 1.05rem; letter-spacing: .04em; }
+      .name small {
+        display: block; margin-top: .3rem; font-size: .78rem;
+        color: #8C97A1; letter-spacing: .02em; font-weight: 400;
+      }
+      .go {
+        font-size: .7rem; letter-spacing: .18em; text-transform: uppercase;
+        color: #8C97A1; white-space: nowrap;
+      }
+      .item:hover .go { color: #E9EEF2; }
+      .foot {
+        margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.1);
+        display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem;
+        font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: #646973;
+      }
+      .foot a:hover { color: #E9EEF2; }
+      @media (max-width: 600px) {
+        h1 { margin-top: 2.5rem; }
+        .item { grid-template-columns: 2.5rem 1fr; }
+        .go { grid-column: 2; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="top">
+        <span>DOCS / 过程文档</span>
+        <span>8 份 MD + INFO.MD</span>
+        <a href="/">← 返回主页</a>
+      </div>
+
+      <h1>过程文档</h1>
+      <p class="lede">
+        《新媒体交互设计》期末大作业要求交付的过程文档：记录怎么用自然语言指挥 AI 完成设计、开发、部署与文档，
+        哪一步改了主意、踩了什么坑。任务书正文列 8 份、目录树只画 5 份，此处按 8 份全收，另附简历数据源 info.md。
+      </p>
+      <div class="meta">
+        <span>白名睿 · 西北大学新闻传播学院</span>
+        <span>2026 / 新媒体交互设计</span>
+        <span>34°N / 108°E · XI'AN</span>
+      </div>
+
+      <div class="list">
+        <a class="item" href="readme.md"><span class="n">00</span><span class="name">readme.md<small>项目说明、目录结构与文档清单</small></span><span class="go">阅读 ↗</span></a>
+        <a class="item" href="Brief.md"><span class="n">01</span><span class="name">Brief.md<small>任务书、交付清单、约束与验收标准</small></span><span class="go">阅读 ↗</span></a>
+        <a class="item" href="PRD.md"><span class="n">02</span><span class="name">PRD.md<small>产品需求文档、功能与验收项</small></span><span class="go">阅读 ↗</span></a>
+        <a class="item" href="Plan.md"><span class="n">03</span><span class="name">Plan.md<small>阶段规划、决策表与踩坑记录</small></span><span class="go">阅读 ↗</span></a>
+        <a class="item" href="Design.md"><span class="n">04</span><span class="name">Design.md<small>视觉与交互设计说明</small></span><span class="go">阅读 ↗</span></a>
+        <a class="item" href="Skills.md"><span class="n">05</span><span class="name">Skills.md<small>用到的技能、工具与脚本清单</small></span><span class="go">阅读 ↗</span></a>
+        <a class="item" href="Agent.md"><span class="n">06</span><span class="name">Agent.md<small>真实指令链与每轮纠偏记录</small></span><span class="go">阅读 ↗</span></a>
+        <a class="item" href="Handoff.md"><span class="n">07</span><span class="name">Handoff.md<small>交接文档、部署与答辩要点</small></span><span class="go">阅读 ↗</span></a>
+        <a class="item" href="info.md"><span class="n">+01</span><span class="name">info.md<small>简历信息唯一数据源</small></span><span class="go">阅读 ↗</span></a>
+      </div>
+
+      <div class="foot">
+        <span>© 2026 白名睿 · 西北大学新闻传播学院</span>
+        <a href="/assignment5/">作业五站点 /assignment5/ ↗</a>
+        <a href="/">bai1971.github.io ↗</a>
+      </div>
+    </div>
+  </body>
+</html>
